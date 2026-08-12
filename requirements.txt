@@ -1,0 +1,9 @@
+# Runtime dependencies for the saved deployment pipelines.
+# The ML libraries are pinned to the versions used to validate the bundled .joblib models.
+streamlit>=1.49,<2
+pandas==2.2.3
+numpy==2.3.5
+scikit-learn==1.8.0
+plotly>=6,<7
+joblib==1.5.3
+xgboost==3.1.3

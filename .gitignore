@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+mlruns/
+mlartifacts/
+.env
+.streamlit/secrets.toml
+data/processed/*.csv
+reports/*.csv
